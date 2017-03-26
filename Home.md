@@ -7,13 +7,13 @@
 
 ***
  
-##Aim:
+## Aim:
 To create a personalised bot for each organisation that can be integrated to handle unknown queries elegantly providing best possible solution and often if not found a humanoid one to keep the user engaged.
 ex-Slack Bot
 
 ***
 
-#Usage:
+# Usage:
 + Install dependencies mentioned in requirements.txt.
 + To train bot open customTrainer.py:
     There you can either run the code that is commented if you do not have your data set apart from you FAQ's
